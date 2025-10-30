@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post a Product - MARKET LINK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        MARKET LINK
+    </header>
+
+    <section>
+        <h2>Post Your Product</h2>
+        <p>Fill in the details below to upload your product for buyers.</p>
+
+        <form id="productForm">
+            <input type="text" id="productName" placeholder="Product Name" required>
+            <input type="number" id="productPrice" placeholder="Product Price (UGX)" required>
+
+            <label>Select Product Category</label>
+            <select id="productCategory" required>
+                <option value="">-- Choose Category --</option>
+                <option>Electronics</option>
+                <option>Fashion</option>
+                <option>Home & Kitchen</option>
+                <option>Books</option>
+                <option>Sports</option>
+                <option>Beauty</option>
+            </select>
+
+            <textarea id="productDesc" placeholder="Short Product Description" required></textarea>
+
+            <input type="text" id="productLocation" placeholder="Location (District/Area)" required>
+
+            <input type="text" id="whatsapp" placeholder="WhatsApp Number" required>
+
+            <label>Upload Product Image</label>
+            <input type="file" id="productImage" accept="image/*" required>
+
+            <div class="button-group">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+
+            <p><a href="index.html" style="text-decoration: underline; color: #4CAF50;">Back to Home</a></p>
+        </form>
+    </section>
+
+    <script src="product-upload.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,376 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 30px;
+    margin: 10px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #45a049;
+}
+
+.image-placeholder {
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+    background-color: #ddd;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+/* Sliding text container */
+.seller-descriptions, .buyer-descriptions {
+    height: 50px; /* height of one line */
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/* All text stacked vertically inside container */
+.seller-descriptions p, .buyer-descriptions p {
+    position: absolute;
+    width: 100%;
+    margin: 0;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* Active text */
+.seller-descriptions p.active, .buyer-descriptions p.active {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (min-width: 768px) {
+    .section-content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .text-block, .image-block {
+        flex: 1;
+    }
+}
+/* Form styling for Seller Sign-up */
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+/* Buyer Products Page */
+.search-bar-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.search-bar-container input {
+    padding: 10px;
+    font-size: 1em;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 200px;
+    box-sizing: border-box;
+}
+
+.search-bar-container button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-bar-container button:hover {
+    background-color: #45a049;
+}
+
+.categories-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.category-card {
+    background-color: #ddd;
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.category-card:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+/* Product Upload Page */
+#productForm {
+    max-width: 550px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#productForm input,
+#productForm select,
+#productForm textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#productForm textarea {
+    height: 100px;
+    resize: none;
+}
+/* ================== Product Upload Page ================== */
+.product-container {
+    width: 420px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.product-container h2 {
+    text-align: center;
+    color: #34495e;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #34495e;
+    font-weight: bold;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #2980b9;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #2980b9;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 15px;
+    transition: 0.25s;
+}
+
+form button:hover {
+    background: #1f5e83;
+}
+
+.reset-btn {
+    background: #c0392b;
+}
+
+.reset-btn:hover {
+    background: #91261c;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #2980b9;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.back-home:hover {
+    color: #1f5e83;
+    text-decoration: underline;
+}
+/* ================== Buyer Marketplace ================== */
+header h1 {
+    text-align: center;
+    padding: 20px 0;
+    color: #2980b9;
+}
+
+.search-filter {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.search-filter input,
+.search-filter select {
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 20px 50px;
+}
+
+.product-card {
+    width: 220px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin: 10px 0 5px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.product-card p {
+    font-size: 14px;
+    margin: 2px 0;
+    text-align: center;
+}
+
+.product-card button {
+    margin-top: 8px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #27ae60;
+    color: white;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.product-card button:hover {
+    background: #1e8449;
+}

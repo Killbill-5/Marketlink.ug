@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Sign-up - MARKET LINK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        MARKET LINK
+    </header>
+
+    <section>
+        <h2>Seller Sign-up</h2>
+        <p>Fill in your details below to create a seller account.</p>
+
+        <form id="sellerForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="whatsapp" placeholder="Your WhatsApp Number" required>
+            <input type="text" name="location" placeholder="Your Location" required>
+            <input type="password" name="password" placeholder="Create Password" required>
+            
+            <div class="button-group">
+                <button type="button" onclick="window.location.href='product-post.html'">
+    Create Account & Post Product
+</button>
+
+    
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+
+        <p><a href="index.html" style="text-decoration: underline; color: #4CAF50;">Back to Home</a></p>
+    </section>
+
+    <script src="seller-signup.js"></script>
+</body>
+</html>

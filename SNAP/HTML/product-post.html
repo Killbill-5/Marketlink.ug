@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Product - MarketLink.UG</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f1f1;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 450px;
+            margin: 50px auto;
+            padding: 25px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 80px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background: #008000;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #006600;
+        }
+
+        .success-msg {
+            display: none;
+            text-align: center;
+            color: green;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Post Your Product</h2>
+
+    <label>Product Name:</label>
+    <input type="text" required>
+
+    <label>Category:</label>
+    <select>
+        <option>Electronics</option>
+        <option>Phones</option>
+        <option>Fashion</option>
+        <option>Food & Agriculture</option>
+        <option>Cosmetics</option>
+        <option>Automotive</option>
+        <option>Real Estate</option>
+        <option>Others</option>
+    </select>
+
+    <label>Region:</label>
+    <select>
+        <option>Kampala</option>
+        <option>Wakiso</option>
+        <option>Gulu</option>
+        <option>Lira</option>
+        <option>Mbarara</option>
+        <option>Jinja</option>
+        <option>Mbale</option>
+    </select>
+
+    <label>Description:</label>
+    <textarea placeholder="Tell buyers more about the product..."></textarea>
+
+    <label>Condition:</label>
+    <select>
+        <option>New</option>
+        <option>Used</option>
+    </select>
+
+    <label>Price (UGX):</label>
+    <input type="number" required>
+
+    <label>WhatsApp Contact:</label>
+    <input type="text" placeholder="+256 xxx xxx xxx" required>
+
+    <label>Upload Product Photo:</label>
+    <input type="file" accept="image/*">
+
+    <button onclick="postProduct()">Post Product</button>
+
+    <p class="success-msg" id="msg">✅ Product Posted Successfully!</p>
+</div>
+
+<script>
+function postProduct() {
+    document.getElementById("msg").style.display = "block";
+
+    setTimeout(() => {
+        window.location.href = "buyer.html";
+    }, 2000);
+}
+</script>
+
+</body>
+</html>
